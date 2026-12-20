@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="generated_audio" path="audio/" />
+    <files-path name="reference_audio" path="references/" />
+    <cache-path name="silk_audio" path="silkq/" />
+</paths>
